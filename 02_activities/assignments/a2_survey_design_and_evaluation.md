@@ -40,30 +40,131 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
-Describe the purpose of your survey:
-```
-write your answer here...
-```
+Purpose of your survey:
+
+```The purpose of this survey is to understand the relationship between music taste and age. In addition we achieve to explore the impact of age in music taste along diferent stages of life, with a special focus on how people of different ages perceive popular music. ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
+
 ```
-write your answer here...
+Target population: People aged 15 to 80 who lives in Toronto. 
+
+Sampling frame: Indivuduals aged 15 to 80 living in Toronto who are part of schools, universities, colleges, formal workplaces or retirement homes.
+
+Sampling units: Randomly selected individuals aged 15 to 80 from a random selection of schools, Universities, Colleges, formal workplaces and retirement homes who actually respond and return the survey. 
+
+Sampling strategy:
+    I choice Two-Stage Cluster Sampling.
+
+    Justification: 
+        To Garantize a representative sampling for each aged group the sampling strategy include two steps. First, a random selection of clusters: schools, universities, colleges, formal workplaces and retirement homes in the Toronto area. Second, a random selection of individuals (units) aged 15 to 80 who are in each of that clusters to complete the survey. 
 ```
 
-Your 5-10 question survey:
+Question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1.	Stratification: Background Information
+    a.	How old are you? 
+    Answer: __________________
+
+    b.	Please write the name of your institution and select the type.
+    Options: High school, University, College, Workplace or Retirement home.
+    Answer: __________________
+
+2.	Musical Preferences
+    a. How much do you enjoy the following  music categories? 
+    Please assign one number to each category: 
+        1-	I really like it, it is always my first choice.  
+        2-	I can listen to it, but it is not my favorite.  
+        3-	I don’t  like it, it is usually my last choice. 
+
+            a.	Popular Music (Pop, Rock, Jazz, Blues,  Soul, Hip Hop, Reggaeton):___
+            b.	Clasic and traditional music ( Classic Music, Salsa, Flamenco, Ranchera, Tango): ___
+            c.	Modern and fusion Music (Electronic, Metal, Funk, Reggae, House):___
+
+3.	Music Preferences by Life Stage
+    Based in the music categories above, please indicate what kind of music you liked during the following life stages.
+    Fill in only the stages that apply to you. 
+        a.	Teen years (15–19)
+        Popular Music___ 
+        Clasic and traditional music: ___
+        Modern and fusion Music ____
+
+        b.	Young adulthood (20–34)
+        Popular Music___ 
+        Clasic and traditional music: ___
+        Modern and fusion Music ____
+
+        c.	Middle adulthood (35–54)
+        Popular Music___ 
+        Clasic and traditional music: ___
+        Modern and fusion Music ____
+
+        d.	Later adulthood (55–80)
+        Popular Music___ 
+        Clasic and traditional music: ___
+        Modern and fusion Music ____
+
+4. For each subgroup below, please respond to the following statements using this scale: 
+    SA = Strongly agree – A = Agree – N= Neutral – D=  Disagree – SD= Strongly disagree.
+    Please select only one per each statement. 
+
+Subgroups:
+
+    a.	 Pop 
+| Statement                                                                 | SA | A | N | D | SD |
+|---------------------------------------------------------------------------|----|---|---|---|----|
+| I enjoy listening to this type of music.                                  |    |   |   |   |    |
+| This type of music today is better or worse than it used to be.           |    |   |   |   |    |
+| This type of music is creative and original.                              |    |   |   |   |    |
+| Artists in this type of music are talented musicians.                     |    |   |   |   |    |
+| The lyrics in this type of music are meaningful.                          |    |   |   |   |    |
+| This type of music expresses feelings that matter to me.                  |    |   |   |   |    |
+| This type of music helps me relax or feel good.                           |    |   |   |   |    |
+| I listen to this type of music frequently.                                |    |   |   |   |    |
+| This type of music today is mostly made for younger people.               |    |   |   |   |    |
+
+    b.	Rock 
+| Statement                                                                 | SA | A | N | D | SD |
+|---------------------------------------------------------------------------|----|---|---|---|----|
+| I enjoy listening to this type of music.                                  |    |   |   |   |    |
+| This type of music today is better or worse than it used to be.           |    |   |   |   |    |
+| This type of music is creative and original.                              |    |   |   |   |    |
+| Artists in this type of music are talented musicians.                     |    |   |   |   |    |
+| The lyrics in this type of music are meaningful.                          |    |   |   |   |    |
+| This type of music expresses feelings that matter to me.                  |    |   |   |   |    |
+| This type of music helps me relax or feel good.                           |    |   |   |   |    |
+| I listen to this type of music frequently.                                |    |   |   |   |    |
+| This type of music today is mostly made for younger people.               |    |   |   |   |    |
+
+    c.	Jazz, Blues , Soul
+| Statement                                                                 | SA | A | N | D | SD |
+|---------------------------------------------------------------------------|----|---|---|---|----|
+| I enjoy listening to this type of music.                                  |    |   |   |   |    |
+| This type of music today is better or worse than it used to be.           |    |   |   |   |    |
+| This type of music is creative and original.                              |    |   |   |   |    |
+| Artists in this type of music are talented musicians.                     |    |   |   |   |    |
+| The lyrics in this type of music are meaningful.                          |    |   |   |   |    |
+| This type of music expresses feelings that matter to me.                  |    |   |   |   |    |
+| This type of music helps me relax or feel good.                           |    |   |   |   |    |
+| I listen to this type of music frequently.                                |    |   |   |   |    |
+| This type of music today is mostly made for younger people.               |    |   |   |   |    |
+
+    d.	Hip Hop, Reggaeton
+| Statement                                                                 | SA | A | N | D | SD |
+|---------------------------------------------------------------------------|----|---|---|---|----|
+| I enjoy listening to this type of music.                                  |    |   |   |   |    |
+| This type of music today is better or worse than it used to be.           |    |   |   |   |    |
+| This type of music is creative and original.                              |    |   |   |   |    |
+| Artists in this type of music are talented musicians.                     |    |   |   |   |    |
+| The lyrics in this type of music are meaningful.                          |    |   |   |   |    |
+| This type of music expresses feelings that matter to me.                  |    |   |   |   |    |
+| This type of music helps me relax or feel good.                           |    |   |   |   |    |
+| I listen to this type of music frequently.                                |    |   |   |   |    |
+| This type of music today is mostly made for younger people.               |    |   |   |   |    |
+
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +172,50 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1.	Sample type: Stratified probability sampling with a cross sectional design.
+
+2.	Sample size: 
+    Fiels sample: 50.000
+    Invitation letters sent to the electronich questionnnaire: 40.000
+    Completed Questionaires expected: 24.000
+    Record number. 4430
+
+3. Target population: Individuals aged 15 and older,  living in the ten provinces of Canada , and are not full time resident of institutions for more than 6 months.
+
+4. Sampling frame: combination of landline and cellular telephone numbers  from the census and various administrative sources with Statistics Canada's dwelling frame.
+
+5. Survey mode(s) : Telephonic survey (computer-assisted), and electronic questionnaire (self-administered).
+
+6. Timeline: This study have a collection period: every 5 years, from september to december, with a reference period: past 12 months precedding interview date.  This specific edition had a Data collection from 2018-09-04 to 2018-12-28.
+
+7. Response rate: 41.9%
+
+8. Weights: 
+    Weighting factors were applied to represent the target population with regard to certain characteristics. 
+    Boostrap weights  have been created for the purpose of design-based variance estimation.  
+    The weights were adjusted so that the weighted income distribution of GVP matched the 2017 CIS distribution by province.
+
+9. Data processing: 
+    Structured Processing used the SSPE set of generalized processing steps and utilities. 
+    Edits were performed automatically and manually at various stages of processing at macro and micro levels: consistency, flow edits,  family relationships, questionnaire flow. 
+
+10. Cleaning, imputation, etc
+    The donor record with the highest score was deemed the "nearest" donor and was chosen to fill in the missing information of the non respondent.
+    Imputation was carried out in nine steps: personal income and family income, formal/informal volunteering, imputing variables in the donation file and the solicitation methods.
+
+11. Sources of error: 
+    Sampling errors: variability estimated using bootstrap method.
+    Non Sampling errors: coverage, non-response, processing, and measurement errors. 
+
+12. Limitations, known biases, etc
+    Excludes households without telephone access.
+    No proxy responses allowed.
+    Potential non-response bias adjusted using administrative data.
+
+13. Link to documentation and any additional sources used
+    Link to documentation: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+    Additional Sources: https://www150.statcan.gc.ca/n1/en/catalogue/89F0115X
+
 ```
 
 ## Rubric
